@@ -1,231 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="tr">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Aurelo — Privacy Policy / Gizlilik Politikası</title>
-<style>
-  :root { color-scheme: light dark; --accent: #d98a2b; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 32px 24px 64px;
-    line-height: 1.6;
-    color: #1a1a1a;
-    background: #ffffff;
-  }
-  @media (prefers-color-scheme: dark) {
-    body { color: #ececec; background: #111; }
-    a { color: #f0b15a; }
-    hr { border-color: #333; }
-  }
-  h1 { font-size: 1.9em; margin-bottom: 4px; }
-  h2 { margin-top: 1.6em; font-size: 1.25em; }
-  h3 { margin-top: 1.3em; font-size: 1.05em; }
-  .lang-toggle { display: flex; gap: 8px; margin: 16px 0 24px; }
-  .lang-toggle a {
-    padding: 6px 14px; border-radius: 999px;
-    background: #eee; color: #1a1a1a; text-decoration: none; font-size: 0.9em; cursor: pointer;
-  }
-  @media (prefers-color-scheme: dark) {
-    .lang-toggle a { background: #2a2a2a; color: #ececec; }
-  }
-  .lang-toggle a.active { background: var(--accent); color: white; }
-  .meta { color: #888; font-size: 0.9em; }
-  ul { padding-left: 1.2em; }
-  hr { margin: 48px 0; border: none; border-top: 1px solid #ddd; }
-  [data-lang] { display: none; }
-</style>
-</head>
-<body>
-
-<div class="lang-toggle">
-  <a data-set-lang="en">English</a>
-  <a data-set-lang="tr">Türkçe</a>
-</div>
-
-<!-- ENGLISH -->
-<section data-lang="en">
-  <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: 24 June 2026 · Effective: 24 June 2026</p>
-
-  <p>This Privacy Policy explains how the Aurelo mobile application ("Aurelo", "we", "us") handles data when you use the app. Aurelo is a golden hour and sun-angle finder developed by Atain Studio.</p>
-
-  <h2>1. Overview</h2>
-  <p>Aurelo has no user accounts and no first-party analytics server. We do not operate any backend that stores your personal data. Most processing happens on your device. A limited set of data is shared with Apple and, in the free tier, with Google, strictly to deliver the features described below.</p>
-
-  <h2>2. Data Aurelo Uses</h2>
-
-  <h3>Location (while using the app)</h3>
-  <p>With your permission, Aurelo accesses your location <strong>only while you are using the app</strong>. Location is used to:</p>
-  <ul>
-    <li>Calculate the sun's position, azimuth, elevation, sunrise/sunset, golden hour and blue hour times for where you are.</li>
-    <li>Request a cloud weather and cloud-cover forecast from Apple WeatherKit.</li>
-  </ul>
-  <p>Your coordinates are sent to Apple WeatherKit to return a forecast for your area. We do not store your location on any server we operate. You can revoke location access at any time in iOS Settings; sun calculations will then fall back to a manually entered or last-known location where available.</p>
-
-  <h3>Camera</h3>
-  <p>The camera feed powers the augmented-reality sun-arc overlay and the optional automatic calibration, where you point the device at the sun so Aurelo can correct compass drift. The camera image is processed <strong>live on your device only</strong>. It is never recorded, saved, or transmitted off the device.</p>
-
-  <h3>Motion &amp; orientation</h3>
-  <p>Aurelo uses device motion, the compass (magnetometer) and orientation sensors to align the AR overlay and point you toward the sun. This data is processed on your device and is not transmitted.</p>
-
-  <h2>3. Apple WeatherKit</h2>
-  <p>Aurelo uses Apple WeatherKit to provide weather and cloud-cover forecasts. To do this, your location is shared with Apple. Apple's handling of this data is governed by Apple's privacy policy and the WeatherKit terms: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
-
-  <h2>4. Advertising — Google AdMob (free tier)</h2>
-  <p>If you use the free version of Aurelo, we display advertisements served by Google AdMob. Before any tracking identifier is used, iOS shows Apple's App Tracking Transparency (ATT) prompt, and ads only use your advertising identifier if you allow it. AdMob may collect:</p>
-  <ul>
-    <li>Advertising identifier (IDFA, with your consent via the ATT prompt)</li>
-    <li>Device information (model, OS version, locale, language)</li>
-    <li>Coarse location derived from IP address</li>
-    <li>Ad interaction data (impressions, clicks)</li>
-  </ul>
-  <p>In the European Economic Area, the United Kingdom, and Switzerland, a consent screen powered by Google's User Messaging Platform (UMP) is shown where you can accept or reject personalised ads.</p>
-  <p>Google AdMob privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-
-  <h2>5. In-App Purchases — RevenueCat &amp; Apple</h2>
-  <p>Aurelo offers an optional one-time purchase, "Aurelo Pro" (lifetime), which unlocks additional features and removes advertising. Purchases are processed by Apple and managed via RevenueCat. RevenueCat receives an anonymised user identifier, App Store receipt data, and basic device information to deliver entitlement state. We do not receive your Apple ID, email, or payment information.</p>
-  <p>RevenueCat privacy policy: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
-  <p>Apple App Store privacy policy: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
-
-  <h2>6. Data We Do Not Collect</h2>
-  <p>Aurelo does not create an account for you and does not collect your name, email, phone number, contacts, or photos. Camera and motion data never leave your device. We do not run our own analytics or advertising servers.</p>
-
-  <h2>7. Your Rights (GDPR / UK GDPR / CCPA)</h2>
-  <p>Depending on where you live, you may have the right to:</p>
-  <ul>
-    <li>Access the personal data processed about you</li>
-    <li>Request correction or deletion of that data</li>
-    <li>Object to or opt out of personalised advertising and the "sale/share" of personal information (you can decline via the ATT prompt and the UMP consent screen)</li>
-    <li>Withdraw consent at any time (in iOS Settings &gt; Privacy)</li>
-    <li>Lodge a complaint with your local data protection authority</li>
-  </ul>
-  <p>Because Aurelo does not store your personal data on our servers, most rights are exercised directly through Apple, Google, and RevenueCat, or by adjusting iOS permissions and uninstalling the app.</p>
-
-  <h2>8. Children</h2>
-  <p>Aurelo is not directed at children under 13 and we do not knowingly collect personal information from them. Where applicable, AdMob is configured with restricted ad serving.</p>
-
-  <h2>9. Data Retention</h2>
-  <p>Aurelo does not retain your personal data on servers we operate. Location is used transiently to produce a result and forecast. Third-party services (Apple, Google, RevenueCat) retain data according to their own policies.</p>
-
-  <h2>10. Changes To This Policy</h2>
-  <p>We may update this policy from time to time. The "Last updated" date at the top reflects the latest revision. Material changes will be communicated inside the app.</p>
-
-  <h2>11. Contact</h2>
-  <p>For privacy-related questions, contact us at: <a href="mailto:ataaunall@gmail.com">ataaunall@gmail.com</a></p>
-
-  <hr />
-  <p class="meta">Developer: Atain Studio · App: Aurelo (com.atainstudio.Aurelo)</p>
-</section>
-
-<!-- TÜRKÇE -->
-<section data-lang="tr">
-  <h1>Gizlilik Politikası</h1>
-  <p class="meta">Son güncelleme: 24 Haziran 2026 · Yürürlük: 24 Haziran 2026</p>
-
-  <p>Bu Gizlilik Politikası, Aurelo mobil uygulamasını ("Aurelo", "biz") kullandığınızda verilerin nasıl işlendiğini açıklar. Aurelo, Atain Studio tarafından geliştirilen bir altın saat ve güneş açısı bulucu uygulamasıdır.</p>
-
-  <h2>1. Genel Bakış</h2>
-  <p>Aurelo'da kullanıcı hesabı ve birinci taraf analitik sunucusu yoktur. Kişisel verilerinizi saklayan herhangi bir arka uç çalıştırmıyoruz. İşlemlerin çoğu cihazınızda gerçekleşir. Sınırlı bir veri kümesi, yalnızca aşağıda açıklanan özellikleri sunmak için Apple ile ve ücretsiz katmanda Google ile paylaşılır.</p>
-
-  <h2>2. Aurelo'nun Kullandığı Veriler</h2>
-
-  <h3>Konum (uygulama kullanılırken)</h3>
-  <p>İzninizle Aurelo, konumunuza <strong>yalnızca uygulamayı kullanırken</strong> erişir. Konum şunlar için kullanılır:</p>
-  <ul>
-    <li>Bulunduğunuz yer için güneşin konumunu, azimut ve yükseklik açısını, gün doğumu/batımı, altın saat ve mavi saat zamanlarını hesaplamak.</li>
-    <li>Apple WeatherKit'ten bulut ve hava tahmini istemek.</li>
-  </ul>
-  <p>Koordinatlarınız, bölgenize ait tahmini döndürmek için Apple WeatherKit'e gönderilir. Konumunuzu işlettiğimiz hiçbir sunucuda saklamayız. Konum erişimini istediğiniz zaman iOS Ayarlar'dan geri alabilirsiniz; bu durumda güneş hesaplamaları mevcutsa elle girilen veya son bilinen konuma geri döner.</p>
-
-  <h3>Kamera</h3>
-  <p>Kamera görüntüsü, artırılmış gerçeklik güneş yayı overlay'ini ve isteğe bağlı otomatik kalibrasyonu çalıştırır; bu kalibrasyonda cihazı güneşe doğrultarak Aurelo'nun pusula sapmasını düzeltmesini sağlarsınız. Kamera görüntüsü <strong>yalnızca cihazınızda canlı olarak</strong> işlenir. Asla kaydedilmez, saklanmaz veya cihaz dışına iletilmez.</p>
-
-  <h3>Hareket &amp; yönelim</h3>
-  <p>Aurelo, AR overlay'ini hizalamak ve sizi güneşe doğru yönlendirmek için cihaz hareketini, pusulayı (manyetometre) ve yönelim sensörlerini kullanır. Bu veriler cihazınızda işlenir ve iletilmez.</p>
-
-  <h2>3. Apple WeatherKit</h2>
-  <p>Aurelo, hava ve bulut tahmini sağlamak için Apple WeatherKit kullanır. Bunun için konumunuz Apple ile paylaşılır. Apple'ın bu verileri işlemesi, Apple'ın gizlilik politikasına ve WeatherKit koşullarına tabidir: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
-
-  <h2>4. Reklam — Google AdMob (ücretsiz katman)</h2>
-  <p>Aurelo'nun ücretsiz sürümünü kullanıyorsanız, Google AdMob aracılığıyla reklam gösteririz. Herhangi bir izleme tanımlayıcısı kullanılmadan önce iOS, Apple'ın App Tracking Transparency (ATT) iznini gösterir ve reklamlar yalnızca izin verirseniz reklam tanımlayıcınızı kullanır. AdMob şunları toplayabilir:</p>
-  <ul>
-    <li>Reklam tanımlayıcısı (IDFA — ATT izni üzerinden onayınızla)</li>
-    <li>Cihaz bilgileri (model, işletim sistemi sürümü, dil, bölge)</li>
-    <li>IP adresinden türetilen yaklaşık konum</li>
-    <li>Reklam etkileşimi verileri (görüntüleme, tıklama)</li>
-  </ul>
-  <p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılar için Google'ın User Messaging Platform (UMP) hizmetiyle bir izin ekranı gösterilir; kişiselleştirilmiş reklamları kabul edebilir veya reddedebilirsiniz.</p>
-  <p>Google AdMob gizlilik politikası: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-
-  <h2>5. Uygulama İçi Satın Alma — RevenueCat &amp; Apple</h2>
-  <p>Aurelo, ek özellikleri açan ve reklamları kaldıran isteğe bağlı tek seferlik bir satın alma olan "Aurelo Pro" (ömür boyu) sunar. Satın almalar Apple tarafından işlenir ve RevenueCat üzerinden yönetilir. RevenueCat, hak durumunu (entitlement) sunmak için anonimleştirilmiş bir kullanıcı kimliği, App Store makbuz verileri ve temel cihaz bilgilerini alır. Apple ID'niz, e-postanız veya ödeme bilgileriniz tarafımıza iletilmez.</p>
-  <p>RevenueCat gizlilik politikası: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
-  <p>Apple App Store gizlilik politikası: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
-
-  <h2>6. Toplamadığımız Veriler</h2>
-  <p>Aurelo sizin için bir hesap oluşturmaz; adınızı, e-postanızı, telefon numaranızı, kişilerinizi veya fotoğraflarınızı toplamaz. Kamera ve hareket verileri asla cihazınızdan çıkmaz. Kendi analitik veya reklam sunucularımızı çalıştırmıyoruz.</p>
-
-  <h2>7. Haklarınız (KVKK / GDPR / CCPA)</h2>
-  <p>Yaşadığınız yere bağlı olarak şu haklara sahip olabilirsiniz:</p>
-  <ul>
-    <li>Hakkınızda işlenen kişisel verilere erişme</li>
-    <li>Bu verilerin düzeltilmesini veya silinmesini talep etme</li>
-    <li>Kişiselleştirilmiş reklama ve kişisel bilgilerin "satışına/paylaşımına" itiraz etme veya vazgeçme (ATT izni ve UMP onay ekranından reddedebilirsiniz)</li>
-    <li>Onayınızı istediğiniz zaman geri çekme (iOS Ayarlar &gt; Gizlilik)</li>
-    <li>Yerel veri koruma makamına şikayette bulunma</li>
-  </ul>
-  <p>Aurelo kişisel verilerinizi kendi sunucularımızda saklamadığı için bu hakların çoğu doğrudan Apple, Google ve RevenueCat üzerinden ya da iOS izinlerini değiştirip uygulamayı kaldırarak kullanılabilir.</p>
-
-  <h2>8. Çocuklar</h2>
-  <p>Aurelo 13 yaş altı çocuklara yönelik değildir ve onlardan bilerek kişisel bilgi toplamayız. Gerektiğinde AdMob kısıtlı reklam yayını ile yapılandırılır.</p>
-
-  <h2>9. Veri Saklama</h2>
-  <p>Aurelo kişisel verilerinizi işlettiğimiz sunucularda saklamaz. Konum, bir sonuç ve tahmin üretmek için geçici olarak kullanılır. Üçüncü taraf hizmetler (Apple, Google, RevenueCat) verileri kendi politikalarına göre saklar.</p>
-
-  <h2>10. Bu Politikadaki Değişiklikler</h2>
-  <p>Bu politikayı zaman zaman güncelleyebiliriz. En üstteki "Son güncelleme" tarihi en son revizyonu yansıtır. Önemli değişiklikler uygulama içinden bildirilir.</p>
-
-  <h2>11. İletişim</h2>
-  <p>Gizlilikle ilgili sorularınız için bize ulaşın: <a href="mailto:ataaunall@gmail.com">ataaunall@gmail.com</a></p>
-
-  <hr />
-  <p class="meta">Geliştirici: Atain Studio · Uygulama: Aurelo (com.atainstudio.Aurelo)</p>
-</section>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atalab</title>
+<link rel="canonical" href="https://atalab.dev/aurelo/privacy/">
 <script>
+// Eski adres: aynı sayfanın atalab.dev'deki yerine gider. Uygulamanın söylediği dil ve # sonrası (paylaşılan program) korunur.
 (function () {
-  function pickLang() {
-    var p = new URLSearchParams(location.search).get("lang");
-    if (p === "tr" || p === "en") return p;
-    return (navigator.language || "en").toLowerCase().indexOf("tr") === 0 ? "tr" : "en";
-  }
-  function apply(lang) {
-    document.querySelectorAll("[data-lang]").forEach(function (el) {
-      el.style.display = el.getAttribute("data-lang") === lang ? "block" : "none";
-    });
-    document.querySelectorAll("[data-set-lang]").forEach(function (el) {
-      el.classList.toggle("active", el.getAttribute("data-set-lang") === lang);
-    });
-    document.documentElement.lang = lang;
-    document.title = lang === "tr"
-      ? "Aurelo — Gizlilik Politikası"
-      : "Aurelo — Privacy Policy";
-  }
-  function setLang(lang) {
-    var url = new URL(location.href);
-    url.searchParams.set("lang", lang);
-    history.replaceState(null, "", url);
-    apply(lang);
-  }
-  document.querySelectorAll("[data-set-lang]").forEach(function (el) {
-    el.addEventListener("click", function () { setLang(el.getAttribute("data-set-lang")); });
-  });
-  apply(pickLang());
+  var h = location.hash, l = new URLSearchParams(location.search).get("lang") || (/^#(tr|en)$/.test(h) ? h.slice(1) : "");
+  if (/^#(tr|en)$/.test(h)) h = "";
+  var s = l === "tr" || l === "en", d = s ? l : /^tr\b/i.test(navigator.language || "") ? "tr" : "en";
+  location.replace("https://atalab.dev/" + (d === "tr" ? "tr/" : "") + "aurelo/privacy/" + (s ? "?lang=" + l : "") + h);
 })();
 </script>
-
+<noscript><meta http-equiv="refresh" content="0; url=https://atalab.dev/tr/aurelo/privacy/"></noscript>
+<style>body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:560px;margin:0 auto;padding:48px 22px;background:#F0F4EC;color:#0F3D2E}a{color:inherit}</style>
+</head>
+<body>
+<p>Bu sayfa taşındı: <a href="https://atalab.dev/tr/aurelo/privacy/">atalab.dev/tr/aurelo/privacy/</a></p>
+<p lang="en">This page has moved: <a href="https://atalab.dev/aurelo/privacy/">atalab.dev/aurelo/privacy/</a></p>
 </body>
 </html>
